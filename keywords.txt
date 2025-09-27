@@ -1,0 +1,99 @@
+#######################################
+#		RT_HW_CONSOLE
+# Syntax Coloring Map 
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+RT_HW_CONSOLE				KEYWORD1
+RT_HW_console			    KEYWORD1
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+#######################################
+# Instances (KEYWORD2)
+#######################################
+dev			        		KEYWORD2
+rdb							KEYWORD2
+mess				        KEYWORD2
+setParam				    KEYWORD2
+begin				        KEYWORD2
+clrHead			        	KEYWORD2
+getOk				        KEYWORD2
+getHead				        KEYWORD2
+getRun				        KEYWORD2
+getDir				        KEYWORD2
+outDebug  					KEYWORD2
+outHead				        KEYWORD2
+outHeadTestLine		        KEYWORD2
+readString			        KEYWORD2
+outSuff				        KEYWORD2
+outChar				        KEYWORD2
+outBlank			        KEYWORD2
+outLine				        KEYWORD2
+outBit				        KEYWORD2 
+outVar				        KEYWORD2
+outTest				        KEYWORD2
+outArr				        KEYWORD2
+outBar				        KEYWORD2
+outHEX				        KEYWORD2
+outCurrentTime	        	KEYWORD2
+outCurrentDate	        	KEYWORD2
+
+outArrPGM        			KEYWORD2
+outArrPGM_ALL        		KEYWORD2
+outArrPGM_DOT        		KEYWORD2 
+outArrPGM_PWM        		KEYWORD2
+outArrPGM_DAC        		KEYWORD2
+outArrPGM_DIN        		KEYWORD2
+outArrPGM_ADC        		KEYWORD2
+outArrPGM_TCH       		KEYWORD2
+outArrPGM_SRV        		KEYWORD2
+outArrPGM_INT        		KEYWORD2
+outArrPGM_N5V        		KEYWORD2
+
+outArrPLC_ALL        		KEYWORD2
+outArrPLC_PWM        		KEYWORD2
+outArrPLC_DAC        		KEYWORD2
+outArrPLC_DIN        		KEYWORD2
+outArrPLC_ADC        		KEYWORD2
+outArrPLC_SRV        		KEYWORD2
+
+
+outUnixTime			        KEYWORD2
+outNameLibrary		        KEYWORD2
+outBoardParam		        KEYWORD2
+outBoardAdd			        KEYWORD2
+outBoardDepth		        KEYWORD2
+outPinsSystem		        KEYWORD2
+outPinsCS 			        KEYWORD2
+outShedulerParameters       KEYWORD2
+outPLCparam        			KEYWORD2
+outNamePinsESP8266        	KEYWORD2
+outNamePinsSTM32        	KEYWORD2
+
+outPinsTest       			KEYWORD2
+outNumUART       			KEYWORD2
+
+outHeadUART		        	KEYWORD2
+outHeadI2C	        		KEYWORD2
+outHeadScanI2C	        	KEYWORD2
+outHeadSPI	        		KEYWORD2
+outHeadSPN		        	KEYWORD2
+
+outHeadMain		     		KEYWORD2
+outHeadMainAdd	     		KEYWORD2
+outHeadSheduler		     	KEYWORD2
+outHeadPins		     		KEYWORD2
+outHeadLink		     		KEYWORD2
+outHeadTestPins	     		KEYWORD2
+outHeadTestUART     		KEYWORD2
+outHeadTestAdd	     		KEYWORD2
+outHeadScanI2C     			KEYWORD2
+outHeadTestDeviceUART()  	KEYWORD2
+outCR    					KEYWORD2
+#######################################
+# Constants (LITERAL1)
+#######################################
